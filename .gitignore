@@ -1,0 +1,18 @@
+# Secrets / server config
+db.php
+.env
+.env.*
+.user.ini
+web.config
+
+# Uploads / runtime
+uploads/
+logs/
+cache/
+tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
